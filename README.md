@@ -2,7 +2,8 @@
 
 I work in cybersecurity: governance, risk and compliance (NIS2, ISO 27001),
 vulnerability management, and IT project management. I run ATL, my
-freelance practice, and from November 2026 I will be working remotely from Taiwan.
+freelance practice, and I have been working remotely from Taiwan since
+November 2026.
 
 Most of what I build starts in my own home lab. This page is a short tour.
 
@@ -26,6 +27,25 @@ Django, PostgreSQL, Capacitor for iOS, Keycloak for sign-in.
 
 → [malun.app](https://malun.app) · [showcase and architecture](https://github.com/Antoine-DOT/malun) ·
 [case study on my site](https://antoineleflon.com/en/projects/malun)
+
+## Pawnch 貓拳
+
+**My iPhone app for daily affirmations in traditional Chinese, made for
+Taiwan**: short, positive phrases in the app, on Home and Lock Screen widgets
+and in notifications. No account, everything stays on the phone. Version 1.0
+is live on [the Taiwan App Store](https://apps.apple.com/tw/app/id6836873362)
+since 3 December 2026.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Antoine-DOT/pawnch-app/main/docs/screenshots/1-today.jpg" width="24%" alt="Pawnch: today's affirmation">
+  <img src="https://raw.githubusercontent.com/Antoine-DOT/pawnch-app/main/docs/screenshots/2-widgets.jpg" width="24%" alt="Pawnch widgets on the Home Screen">
+  <img src="https://raw.githubusercontent.com/Antoine-DOT/pawnch-app/main/docs/screenshots/3-lock.jpg" width="24%" alt="Pawnch widget on the Lock Screen">
+</p>
+
+Native SwiftUI and WidgetKit, RevenueCat for the subscription, no backend.
+
+→ [showcase](https://github.com/Antoine-DOT/pawnch-app) ·
+[case study on my site](https://antoineleflon.com/en/projects/pawnch)
 
 ## ATL-Lab
 
