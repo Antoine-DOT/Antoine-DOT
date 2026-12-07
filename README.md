@@ -5,6 +5,10 @@ vulnerability management, and IT project management. I run ATL, my
 freelance practice, and I have been working remotely from Taiwan since
 November 2026.
 
+→ **Consulting**: ISO 27001 and NIS2 audits, EBIOS RM risk analysis and CISO
+support for large organisations and IT services firms, time-and-materials or
+fixed-price: [antoineleflon.com/en/atl](https://antoineleflon.com/en/atl)
+
 Most of what I build starts in my own home lab. This page is a short tour.
 
 ## Malun
@@ -90,5 +94,6 @@ machinery. The project is archived.
 ## Contact
 
 [antoineleflon.com](https://antoineleflon.com) ·
+[Consulting (ATL)](https://antoineleflon.com/en/atl) ·
 [LinkedIn](https://www.linkedin.com/in/aleflon-cybersec/) ·
 [Malt](https://www.malt.fr/profile/antoineleflon1)
